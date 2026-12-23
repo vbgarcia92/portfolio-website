@@ -1,65 +1,201 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vinicius Garcia | Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinicius Garcia · Quality Engineer</title>
+  <meta name="description" content="Vinicius Garcia is a Quality Engineer in Brisbane, Australia. He builds test strategies, automation and performance checks, and ships small web apps on the side.">
+  <meta name="theme-color" content="#140b2e">
+  <link rel="canonical" href="https://vinigarcia.com/">
+  <meta property="og:title" content="Vinicius Garcia · Quality Engineer">
+  <meta property="og:description" content="Quality Engineer in Brisbane. Test automation, performance and the apps I build on the side.">
+  <meta property="og:url" content="https://vinigarcia.com/">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Vinicius Garcia</h1>
-        <p>Performance Engineer · Brisbane, AU</p>
-        <nav>
-            <a href="#projects">Projects</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+  <div class="sky" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="horizon"></div>
+  </div>
 
-    <main>
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="project-grid">
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Back to top">vini<span>.qa</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#apps">Apps</a>
+      <a href="#contact" class="nav-cta">Say hi</a>
+    </nav>
+  </header>
 
-                <div class="project-card">
-                    <h3>Currency Converter</h3>
-                    <p>Converts Vietnamese Dong (VND) to Australian Dollar (AUD) in real time.</p>
-                    <a href="projects/currency-converter/index.html">View Project →</a>
-                </div>
+  <main>
 
-                <div class="project-card">
-                    <h3>Card Game Score Keeper</h3>
-                    <p>Track scores across multiple players for card games.</p>
-                    <a href="projects/gp-pontinho/index.html">View Project →</a>
-                </div>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Quality Engineer · Brisbane, AU</p>
+        <h1>I break things<br>on purpose, <span class="grad">so users never do.</span></h1>
+        <p class="lead">
+          I'm Vinicius (Vini). I help teams ship software they can trust, with
+          test strategies, automation and performance checks built into the way
+          they work. After hours I build small web apps for my own life.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">What I do</a>
+          <a class="btn btn-ghost" href="#apps">See my apps →</a>
+        </div>
+      </div>
 
-                <div class="project-card">
-                    <h3>Fitness &amp; Wellness Tracker</h3>
-                    <p>Log lifts and PRs, plan workouts, and run a daily 75 Hard checklist.</p>
-                    <a href="projects/fitness/index.html">View Project →</a>
-                </div>
+      <div class="hero-card" aria-label="A playful test report">
+        <div class="card-head">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="mono">vini.spec.ts</span>
+        </div>
+        <ul class="test-list mono">
+          <li class="pass"><b>✓</b> finds bugs before users do</li>
+          <li class="pass"><b>✓</b> automates the boring checks</li>
+          <li class="pass"><b>✓</b> keeps p95 latency honest</li>
+          <li class="pass"><b>✓</b> ships side projects for fun</li>
+          <li class="skip"><b>○</b> knows when to stop testing <em>(pending)</em></li>
+        </ul>
+        <div class="card-foot mono">
+          <span class="ok">4 passed</span><span class="sk">1 skipped</span><span class="muted">in 0.42s</span>
+        </div>
+      </div>
+    </section>
 
-            </div>
-        </section>
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <div class="section-label"><span>01</span> About</div>
+      <div class="about-grid">
+        <div>
+          <h2>Quality is a team sport. I'm the one keeping score.</h2>
+        </div>
+        <div class="about-text">
+          <!-- TODO: replace with your LinkedIn summary: current company, years of experience, past roles. -->
+          <p>
+            I'm a Quality Engineer based in Brisbane, Australia. My work sits where
+            development meets delivery. I plan how a product gets tested, automate
+            what should never be checked by hand twice, and make sure the system
+            still performs when real traffic arrives.
+          </p>
+          <p>
+            I started out in performance engineering, and it shows. I care about
+            speed and reliability as much as correctness. Outside work I'm teaching
+            myself to build for the web, one small app at a time.
+          </p>
+        </div>
+      </div>
+    </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I'm building my software development skills through hands-on projects.
-               This portfolio is a living record of that journey.</p>
-        </section>
+    <!-- WORK / SKILLS -->
+    <section id="work" class="section reveal">
+      <div class="section-label"><span>02</span> What I do</div>
+      <h2 class="section-title">The day job</h2>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Find me on <a href="https://github.com/vbgarcia92" target="_blank">GitHub</a></p>
-        </section>
-    </main>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="pillar-icon">🧭</div>
+          <h3>Test strategy</h3>
+          <p>Risk-based plans that put effort where failures would hurt most, agreed with the team before a line of code is written.</p>
+        </article>
+        <article class="pillar">
+          <div class="pillar-icon">🤖</div>
+          <h3>Test automation</h3>
+          <p>UI and API suites that run on every change, so regressions are caught in the pipeline and not in production.</p>
+        </article>
+        <article class="pillar">
+          <div class="pillar-icon">⚡</div>
+          <h3>Performance engineering</h3>
+          <p>Load and stress tests, response-time budgets and bottleneck hunting, so the app stays fast under pressure.</p>
+        </article>
+        <article class="pillar">
+          <div class="pillar-icon">🔁</div>
+          <h3>Quality in CI/CD</h3>
+          <p>Quality gates, reporting and fast feedback loops built into the delivery pipeline.</p>
+        </article>
+      </div>
 
-    <footer>
-        <p>Built by Vinicius Garcia · 2026</p>
-    </footer>
+      <!-- TODO: add the specific tools you use (e.g. from your LinkedIn skills). -->
+      <ul class="chips" aria-label="Skills">
+        <li>Test planning</li>
+        <li>Exploratory testing</li>
+        <li>API testing</li>
+        <li>Load &amp; stress testing</li>
+        <li>Regression suites</li>
+        <li>CI/CD</li>
+        <li>JavaScript</li>
+        <li>HTML &amp; CSS</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- APPS -->
+    <section id="apps" class="section reveal">
+      <div class="section-label"><span>03</span> Side projects</div>
+      <div class="apps-head">
+        <h2 class="section-title">Apps I built for myself</h2>
+        <p class="muted">Small tools that solve my own problems. All of them run in the browser, no sign-up needed.</p>
+      </div>
+
+      <div class="apps">
+        <a class="app app-featured" href="projects/fitness/index.html">
+          <div class="app-top">
+            <span class="app-icon">🏋️</span>
+            <span class="tag">Health</span>
+          </div>
+          <h3>Fitness &amp; Wellness Tracker</h3>
+          <p>Log lifts and PRs, plan workouts and diet, and run a 90-day challenge with a daily checklist.</p>
+          <span class="app-link">Open app <b>→</b></span>
+        </a>
+
+        <a class="app" href="projects/gp-pontinho/index.html">
+          <div class="app-top">
+            <span class="app-icon">🃏</span>
+            <span class="tag">Game</span>
+          </div>
+          <h3>Grand Prix do Pontinho</h3>
+          <p>A score keeper for Pontinho, the Brazilian card game. Tracks every player, every round.</p>
+          <span class="app-link">Open app <b>→</b></span>
+        </a>
+
+        <a class="app" href="projects/currency-converter/index.html">
+          <div class="app-top">
+            <span class="app-icon">💱</span>
+            <span class="tag">Travel</span>
+          </div>
+          <h3>Vietgem · VND → AUD</h3>
+          <p>A quick converter from Vietnamese Dong to Australian Dollars using live exchange rates.</p>
+          <span class="app-link">Open app <b>→</b></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact reveal">
+      <div class="contact-card">
+        <p class="eyebrow">Let's talk</p>
+        <h2>Need someone to make your release <span class="grad">boring</span>, in the best way?</h2>
+        <p class="muted">I'm happy to chat about quality engineering, testing or the apps above.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/vbgarcia/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/vbgarcia92" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="brand">vini<span>.qa</span></span>
+    <span class="muted">Tested by hand, built with care · © <span id="year">2026</span> Vinicius Garcia</span>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
